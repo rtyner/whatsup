@@ -419,6 +419,10 @@
   "lat": 28.7191059,
   "lon": -81.3584285
  },
+ "1802 e 3rd ave, tampa, fl 33605, usa, tampa, fl, fl, us": {
+  "lat": 27.9603563,
+  "lon": -82.4391057
+ },
  "1802 sinclair hills road, lutz, fl, fl, us": {
   "lat": 28.0911957,
   "lon": -82.4482916
@@ -721,6 +725,10 @@
   "lat": 27.9546072,
   "lon": -81.9460587
  },
+ "2837 s frontage rd, plant city, fl, fl, us": {
+  "lat": 28.0362039,
+  "lon": -82.0940584
+ },
  "2837 south frontage road, plant city, fl, fl, us": {
   "lat": 28.0362039,
   "lon": -82.0940584
@@ -865,6 +873,10 @@
   "lat": 28.6001966,
   "lon": -81.3530572
  },
+ "3755 tenoroc mine road, lakeland, fl, fl, us": {
+  "lat": 28.1000379,
+  "lon": -81.8821527
+ },
  "3800 us highway 98 n, lakeland, fl, fl, us": {
   "lat": 28.0906367,
   "lon": -81.9739357
@@ -993,6 +1005,7 @@
   "lat": 27.9909399,
   "lon": -82.4319431
  },
+ "4802 w knights griffin rd, plant city, fl 33565, usa, plant city, fl, fl, us": null,
  "4810 north himes avenue, tampa, fl, fl, us": {
   "lat": 27.9897764,
   "lon": -82.5012664
@@ -1000,6 +1013,10 @@
  "4882 new broad st, orlando, fl 32814, usa, orlando, fl, fl, us": {
   "lat": 28.5683234,
   "lon": -81.3262699
+ },
+ "500 channelside dr, tampa, fl 33602, usa, tampa, fl, fl, us": {
+  "lat": 27.9436712,
+  "lon": -82.4511938
  },
  "500 orange avenue, orlando, fl, fl, us": {
   "lat": 28.5499655,
@@ -1177,6 +1194,10 @@
  "6920 e fletcher ave, tampa, fl 33637, usa, tampa, fl, fl, us": {
   "lat": 28.0720492,
   "lon": -82.3693613
+ },
+ "6943 w hillsborough ave,, tampa, fl, fl, us": {
+  "lat": 27.9960583,
+  "lon": -82.471027
  },
  "699 cypress gardens boulevard, winter haven, fl, fl, us": {
   "lat": 27.9801848,
@@ -1639,6 +1660,10 @@
   "lat": 47.4211098,
   "lon": 9.7489205
  },
+ "dufourstrasse 50, 9000 st. gallen, switzerland, st. gallen, ch": {
+  "lat": 47.4300025,
+  "lon": 9.3722184
+ },
  "ebnaterstrasse 31, wattwil, ch": {
   "lat": 47.3005897,
   "lon": 9.091203
@@ -1667,6 +1692,10 @@
  "europaallee 36, zürich, zh, zh, ch": {
   "lat": 47.3790111,
   "lon": 8.53255
+ },
+ "falkenstrasse 1, 8001 zürich, switzerland, zürich, zh, zh, ch": {
+  "lat": 47.3657678,
+  "lon": 8.5485022
  },
  "fallenbrunnen 14, 88045 friedrichshafen, germany, friedrichshafen, bw, bw, de": {
   "lat": 47.6655701,
