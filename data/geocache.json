@@ -173,6 +173,10 @@
   "lat": 28.0554089,
   "lon": -82.5062454
  },
+ "1180 seven seas drive, bay lake, fl 32836, orlando, fl, fl, us": {
+  "lat": 28.4190753,
+  "lon": -81.5817158
+ },
  "120 west pineview street, altamonte springs, fl, fl, us": {
   "lat": 28.6808169,
   "lon": -81.371684
@@ -193,6 +197,7 @@
   "lat": 27.9530554,
   "lon": -82.7927506
  },
+ "1221 natures way blvd, valrico, fl 33596, usa, valrico, fl, fl, us": null,
  "12276 e colonial dr, orlando, fl 32826, usa, orlando, fl, fl, us": {
   "lat": 28.5646855,
   "lon": -81.1959623
@@ -306,6 +311,10 @@
  "1486 e buena vista dr, lake buena vista, fl 32830, orlando, fl, fl, us": {
   "lat": 28.3791098,
   "lon": -81.5062837
+ },
+ "150 2nd ave n, st. petersburg, fl 33701, usa, st. petersburg, fl, fl, us": {
+  "lat": 27.7733052,
+  "lon": -82.6469934
  },
  "1502 e sligh ave, tampa, fl 33610, riverview, fl, fl, us": {
   "lat": 28.0106087,
@@ -893,6 +902,7 @@
   "lat": 27.9774907,
   "lon": -82.5077651
  },
+ "400 bonnet spgs blvd, lakeland, fl 33815, usa, lakeland, fl, fl, us": null,
  "400 n primrose dr, orlando, fl 32803, usa, orlando, fl, fl, us": {
   "lat": 28.5483644,
   "lon": -81.3483587
@@ -1275,6 +1285,10 @@
  "800 second ave ne, saint petersburg, fl, fl, us": {
   "lat": 27.7678138,
   "lon": -82.6452774
+ },
+ "8001 double branch rd., tampa, fl, fl, us": {
+  "lat": 28.0122658,
+  "lon": -82.6361157
  },
  "8015 s orange ave, orlando, fl, fl, us": {
   "lat": 28.4532664,
@@ -1771,6 +1785,10 @@
  },
  "g1 raum für kultur, gunzoweg 1 88662 überlingen, überlingen , germany": null,
  "g82x+ff häggenschwil, st. gallen, ch": null,
+ "gallusplatz, st. gallen, ch": {
+  "lat": 47.422605,
+  "lon": 9.3760198
+ },
  "general-guisan-strasse 19, winterthur, zh, zh, ch": {
   "lat": 47.4988958,
   "lon": 8.7328624
@@ -2171,6 +2189,10 @@
  "mythenquai 10, 8002 zürich, switzerland, zürich, ch": {
   "lat": 47.3615621,
   "lon": 8.5351002
+ },
+ "mythenquai 6, 8002 zürich, switzerland, zürich, zh, zh, ch": {
+  "lat": 47.3617428,
+  "lon": 8.5347847
  },
  "mythenquai 9, 8002 zürich, schweiz, zürich, ch": {
   "lat": 47.3616995,
