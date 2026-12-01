@@ -673,6 +673,7 @@
   "lat": 28.5709834,
   "lon": -81.3398087
  },
+ "2514 leaning pine ln, plant city, fl 33565, usa, plant city, fl, fl, us": null,
  "2514 leaning pine ln, plant city, fl, fl, us": null,
  "2525 phillipe park way, shelter 7, safety harbor, fl, fl, us": {
   "lat": 28.0092809,
@@ -755,6 +756,10 @@
  "3 phoenix building, 30 s magnolia ave, orlando, fl 32801, orlando, fl, fl, us": {
   "lat": 28.541523,
   "lon": -81.377631
+ },
+ "300 1st ave n, st. petersburg, fl 33701, usa, st. petersburg, fl, fl, us": {
+  "lat": 27.770099,
+  "lon": -82.637279
  },
  "300 cypress gardens blvd, winter haven, fl, fl, us": {
   "lat": 27.9921612,
@@ -1216,6 +1221,10 @@
  "701 channelside drive, tampa, fl, fl, us": {
   "lat": 27.9440723,
   "lon": -82.4448796
+ },
+ "702 e orange st, lakeland, fl, fl, us": {
+  "lat": 28.0416311,
+  "lon": -81.9504623
  },
  "7215 corner dr, orlando, fl 32827, usa, orlando, fl, fl, us": {
   "lat": 28.3825838,
@@ -2024,6 +2033,10 @@
   "lat": 47.767608,
   "lon": 9.1567004
  },
+ "konstanz hbf, konstanz, de": {
+  "lat": 47.659216,
+  "lon": 9.1750718
+ },
  "kreuzlinger straße 19, konstanz, de": {
   "lat": 47.6571982,
   "lon": 9.1718524
@@ -2198,6 +2211,10 @@
   "lat": 47.3616995,
   "lon": 8.5367009
  },
+ "mythenquai 95, 8002 zürich, switzerland, zürich, zh, zh, ch": {
+  "lat": 47.3535591,
+  "lon": 8.5357489
+ },
  "mühlbachstr. 115 88662 überlingen, überlingen, germany": {
   "lat": 47.7605439,
   "lon": 9.1871076
@@ -2353,6 +2370,10 @@
  "rämistrasse 101, zürich, ch": {
   "lat": 47.3764545,
   "lon": 8.5481666
+ },
+ "römerstr. 30 88662 überlingen bambergen, überlingen bambergen, germany": {
+  "lat": 47.7954279,
+  "lon": 9.1976779
  },
  "römerstr. 30 88662 überlingen, überlingen, germany": {
   "lat": 47.7954279,
