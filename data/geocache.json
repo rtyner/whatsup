@@ -1563,6 +1563,10 @@
   "lat": 47.3685768,
   "lon": 8.537048
  },
+ "bleicherweg 68, 8002 zürich, switzerland, zürich, zh, zh, ch": {
+  "lat": 47.3669581,
+  "lon": 8.533296
+ },
  "bodanstraße 20, konstanz, de": {
   "lat": 47.6583293,
   "lon": 9.174026
@@ -2218,6 +2222,14 @@
  "mühlbachstr. 115 88662 überlingen, überlingen, germany": {
   "lat": 47.7605439,
   "lon": 9.1871076
+ },
+ "münsterhof, zürich, ch": {
+  "lat": 47.3701212,
+  "lon": 8.5408844
+ },
+ "münsterplatz 11 88662 überlingen, überlingen, germany": {
+  "lat": 47.7673012,
+  "lon": 9.161262
  },
  "münsterplatz 5 88662 überlingen, ueberlingen, germany": {
   "lat": 47.7675289,
