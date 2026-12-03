@@ -743,6 +743,7 @@
   "lat": 28.0362039,
   "lon": -82.0940584
  },
+ "2842 s alafaya trail ste 150, orlando, fl 32828, usa, orlando, fl, fl, us": null,
  "290 holden ave, orlando, fl, fl, us": {
   "lat": 28.4944063,
   "lon": -81.4132886
@@ -886,6 +887,10 @@
  "369 n new york ave, winter park, fl, fl, us": {
   "lat": 28.6001966,
   "lon": -81.3530572
+ },
+ "375 seminole blvd., largo, 33770, fl, clearwater, fl, fl, us": {
+  "lat": 27.9136172,
+  "lon": -82.7870829
  },
  "3755 tenoroc mine road, lakeland, fl, fl, us": {
   "lat": 28.1000379,
@@ -1394,6 +1399,10 @@
  "abigstr. 9 a 88662 überlingen, überlingen, germany": {
   "lat": 47.7730402,
   "lon": 9.1863958
+ },
+ "adlisbergstrasse 36, zürich, zh, zh, ch": {
+  "lat": 47.3754838,
+  "lon": 8.576269
  },
  "albirnau / rengoldshauserstraße 88662 überlingen, überlingen, germany": {
   "lat": 47.7603002,
