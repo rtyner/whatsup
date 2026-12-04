@@ -719,6 +719,10 @@
   "lat": 27.8300136,
   "lon": -82.6460295
  },
+ "276 s orlando ave, winter park, fl, fl, us": {
+  "lat": 28.5957611,
+  "lon": -81.3648646
+ },
  "2800 75th st n, st. petersburg, fl 33710, saint petersburg, fl, fl, us": {
   "lat": 27.7869282,
   "lon": -82.729419
@@ -1212,6 +1216,10 @@
   "lon": -81.4647522
  },
  "6920 e fletcher ave, tampa, fl 33637, usa, tampa, fl, fl, us": {
+  "lat": 28.0720492,
+  "lon": -82.3693613
+ },
+ "6920 e fletcher ave, tampa, fl, fl, us": {
   "lat": 28.0720492,
   "lon": -82.3693613
  },
@@ -1898,6 +1906,10 @@
  "hauptstr. 44 88662 überlingen, überlingen, germany": {
   "lat": 47.8047037,
   "lon": 9.2381269
+ },
+ "hauptstrasse 27, 8872 weesen, switzerland, weesen, sg, sg, ch": {
+  "lat": 47.1355803,
+  "lon": 9.0984847
  },
  "hauptstrasse 42, kreuzlingen, tg, tg, ch": {
   "lat": 47.6505744,
@@ -2732,6 +2744,10 @@
  "zurich city center, stampfenbachstrasse 60, 8006 zürich,, zurich, ch": {
   "lat": 47.3812254,
   "lon": 8.5424567
+ },
+ "zurich hauptbahnhof, zurich, ch": {
+  "lat": 47.3781008,
+  "lon": 8.5393635
  },
  "zürcherstrasse 2, 8400 winterthur, switzerland, winterthur, zh, zh, ch": {
   "lat": 47.4989879,
