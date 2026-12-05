@@ -299,6 +299,10 @@
   "lat": 28.5729581,
   "lon": -81.417376
  },
+ "13830 w hillsborough ave, tampa, fl, fl, us": {
+  "lat": 27.9960583,
+  "lon": -82.471027
+ },
  "14111 shoreside way, winter garden, fl, fl, us": {
   "lat": 28.4732108,
   "lon": -81.6239142
@@ -613,6 +617,10 @@
   "lat": 27.7689572,
   "lon": -82.6570186
  },
+ "222 22nd street south, saint petersburg, fl, fl, us": {
+  "lat": 27.7690478,
+  "lon": -82.6625983
+ },
  "2223 n west shore blvd, 207, tampa, fl, fl, us": {
   "lat": 27.964542,
   "lon": -82.5207208
@@ -738,6 +746,10 @@
  "2810 lakeland highlands rd, lakeland, fl 33803, usa, lakeland, fl, fl, us": {
   "lat": 27.9546072,
   "lon": -81.9460587
+ },
+ "2837 s frontage rd, plant city, fl 33566, usa, plant city, fl, fl, us": {
+  "lat": 28.0362039,
+  "lon": -82.0940584
  },
  "2837 s frontage rd, plant city, fl, fl, us": {
   "lat": 28.0362039,
@@ -1400,6 +1412,10 @@
   "lat": 27.8905585,
   "lon": -82.6656623
  },
+ "975 s charles richard beall blvd, debary, fl 32713, usa, debary, fl, fl, us": {
+  "lat": 28.8410924,
+  "lon": -81.3219724
+ },
  "975 west fairbanks avenue, orlando, fl, fl, us": {
   "lat": 28.5858619,
   "lon": -81.3740422
@@ -1483,6 +1499,10 @@
  "bahnhofpl. 1, 9000 st. gallen, switzerland, st gallen, ch": {
   "lat": 47.42299,
   "lon": 9.3706622
+ },
+ "bahnhofplatz 15, 8001 zürich, switzerland, zürich, zh, zh, ch": {
+  "lat": 47.3774122,
+  "lon": 8.5399706
  },
  "bahnhofplatz 2, radolfzell, de": {
   "lat": 47.7361897,
@@ -1964,6 +1984,10 @@
   "lat": 47.6598131,
   "lon": 9.1717826
  },
+ "hägerstr. 12 88662 überlingen, überlingen, germany": {
+  "lat": 47.7708827,
+  "lon": 9.1692343
+ },
  "hüttenkopfstrasse 70, zürich, ch": {
   "lat": 47.3995277,
   "lon": 8.5726523
@@ -2400,6 +2424,10 @@
   "lat": 47.7704312,
   "lon": 9.1813822
  },
+ "rämistrasse 101, 8006 zürich, switzerland, zürich, zh, zh, ch": {
+  "lat": 47.3764545,
+  "lon": 8.5481666
+ },
  "rämistrasse 101, zürich, ch": {
   "lat": 47.3764545,
   "lon": 8.5481666
@@ -2467,6 +2495,10 @@
  "seegang zwischen überlingen und ludwigshafen, überlingen, germany": {
   "lat": 47.8283403,
   "lon": 9.0932947
+ },
+ "seepromenade 11, 1. stock 88662 überlingen, überlingen, germany": {
+  "lat": 47.765508,
+  "lon": 9.160678
  },
  "seepromenade 2 88662 überlingen, überlingen, germany": {
   "lat": 47.7654353,
@@ -2588,6 +2620,10 @@
  "theaterstrasse 17, 8400 winterthur, switzerland, winterthur, zh, zh, ch": {
   "lat": 47.5036319,
   "lon": 8.7275916
+ },
+ "theaterstrasse 6, 8001 zürich, switzerland, zürich, zh, zh, ch": {
+  "lat": 47.3656276,
+  "lon": 8.5476741
  },
  "thurgauerstrasse 36, 8050 zürich, switzerland, zürich, zh, zh, ch": {
   "lat": 47.414024,
