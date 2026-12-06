@@ -87,6 +87,10 @@
   "lat": 27.857244,
   "lon": -82.3318392
  },
+ "1049 central ave, st. petersburg, fl 33705, usa, st. petersburg, fl, fl, us": {
+  "lat": 27.771025,
+  "lon": -82.651581
+ },
  "105 central park dr, largo, fl 33771, usa, largo, fl, fl, us": {
   "lat": 27.9143224,
   "lon": -82.7845335
@@ -699,6 +703,10 @@
   "lat": 28.5678444,
   "lon": -81.3730693
  },
+ "2606 fairfield ave s, st. petersburg, fl 33712, usa, st. petersburg, fl, fl, us": {
+  "lat": 27.76333,
+  "lon": -82.671227
+ },
  "261 sw 8th st, miami, fl 33130, miami, fl, fl, us": {
   "lat": 25.7663355,
   "lon": -80.1984896
@@ -1069,6 +1077,10 @@
  "501 2nd ave ne, st. petersburg, fl, fl, us": {
   "lat": 27.7736588,
   "lon": -82.6297559
+ },
+ "501 5th ave. ne., saint petersburg, fl, fl, us": {
+  "lat": 27.7712264,
+  "lon": -82.6340259
  },
  "502 w henry ave, tampa, fl, fl, us": {
   "lat": 27.9996562,
