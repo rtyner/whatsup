@@ -43,6 +43,10 @@
   "lat": 28.7453809,
   "lon": -81.3056689
  },
+ "1000 central ave suite 100, st. petersburg, fl 33705, usa, st. petersburg, fl, fl, us": {
+  "lat": 27.7709282,
+  "lon": -82.6483952
+ },
  "1000 holt ave, winter park, fl 32789, usa, winter park, fl, fl, us": {
   "lat": 28.5925815,
   "lon": -81.3483095
@@ -335,6 +339,10 @@
  "153 sugar belle drive ,, winter garden, fl, fl, us": {
   "lat": 28.3799893,
   "lon": -81.6174722
+ },
+ "15357 amberly dr, tampa, fl 33647, usa, tampa, fl, fl, us": {
+  "lat": 28.0892644,
+  "lon": -82.3930013
  },
  "1540 n bend dr, tarpon springs, fl 34689, usa, tarpon springs, fl, fl, us": {
   "lat": 28.140665,
@@ -919,6 +927,10 @@
  "3755 tenoroc mine road, lakeland, fl, fl, us": {
   "lat": 28.1000379,
   "lon": -81.8821527
+ },
+ "3755 us-17, sanford, fl, fl, us": {
+  "lat": 28.7591118,
+  "lon": -81.2857776
  },
  "3800 us highway 98 n, lakeland, fl, fl, us": {
   "lat": 28.0906367,
@@ -1589,6 +1601,10 @@
   "lon": 8.540068
  },
  "beatengasse 11, 8001 zürich, switzerland, zürich, zh, zh, ch": {
+  "lat": 47.3756621,
+  "lon": 8.540068
+ },
+ "beatengasse 11, zürich, ch": {
   "lat": 47.3756621,
   "lon": 8.540068
  },
@@ -2747,6 +2763,10 @@
  "winterersteig 23, 78462 konstanz, germany, konstanz, bw, bw, de": {
   "lat": 47.6683566,
   "lon": 9.1623147
+ },
+ "winterthur, switzerland, winterthur, zh, zh, ch": {
+  "lat": 47.4991723,
+  "lon": 8.7291498
  },
  "wolfgangstrasse 53, st. gallen, ch": {
   "lat": 47.4031897,
