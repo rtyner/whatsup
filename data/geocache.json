@@ -1138,6 +1138,10 @@
   "lat": 27.9338945,
   "lon": -82.2918344
  },
+ "535 dr m.l.k. jr st n, st. petersburg, fl 33701, usa, st. petersburg, fl, fl, us": {
+  "lat": 27.7783149,
+  "lon": -82.646353
+ },
  "5365 hamlin groves trail,, winter garden, fl, fl, us": {
   "lat": 28.4672426,
   "lon": -81.6285341
@@ -1697,6 +1701,10 @@
  "chancey road, zephyrhills, fl, fl, us": {
   "lat": 28.2073181,
   "lon": -82.1732931
+ },
+ "christophstr. 10 88662 überlingen, überlingen, germany": {
+  "lat": 47.7675447,
+  "lon": 9.1574872
  },
  "christophstr. 15 88662 überlingen, überlingen, germany": {
   "lat": 47.7680531,
@@ -2263,6 +2271,10 @@
   "lat": 47.8965932,
   "lon": 16.9067018
  },
+ "marktstätte 6, 78462 konstanz-altstadt, germany, konstanz, bw, bw, de": {
+  "lat": 47.66065,
+  "lon": 9.1769461
+ },
  "maximo park, pinellas point dr s & sunshine skyway ln s, st. petersburg, fl, fl, us": null,
  "mcmullen booth and enterprise, clearwater, fl, fl, us": {
   "lat": 28.012207,
@@ -2491,6 +2503,10 @@
  "schiffbaustrasse 10, zürich, ch": {
   "lat": 47.3891509,
   "lon": 8.5177829
+ },
+ "schmidgasse 6, 8001 zürich, switzerland, zürich, zh, zh, ch": {
+  "lat": 47.3746625,
+  "lon": 8.5435369
  },
  "schwendetalstrasse 85, 9057 wasserauen, switzerland, wasserauen, ai, ai, ch": {
   "lat": 47.2857062,
