@@ -231,6 +231,10 @@
   "lon": -81.3971322
  },
  "12550 morris bridge rd, thonotosassa, fl 33592, usa, thonotosassa, fl, fl, us": null,
+ "12550 morris bridge rd, thonotosassa, fl, fl, us": {
+  "lat": 28.0802059,
+  "lon": -82.3326366
+ },
  "12550 morris bridge road, thonotosassa, fl, fl, us": {
   "lat": 28.0802059,
   "lon": -82.3326366
@@ -435,6 +439,10 @@
  "17301 rockridge rd, polk city, fl, fl, us": {
   "lat": 28.18168,
   "lon": -81.832774
+ },
+ "1776 11th ave n, st. petersburg, fl 33713, usa, st. petersburg, fl, fl, us": {
+  "lat": 27.78273,
+  "lon": -82.671364
  },
  "1776 11th ave n, st. petersburg, fl, fl, us": {
   "lat": 27.7828447,
@@ -1504,6 +1512,10 @@
   "lat": 47.7767939,
   "lon": 9.1590315
  },
+ "auf der münstertreppe, überlingen, germany": {
+  "lat": 47.7705267,
+  "lon": 9.1481023
+ },
  "aufkircher str. 32 88662 überlingen, überlingen, germany": {
   "lat": 47.7698718,
   "lon": 9.1591322
@@ -1571,6 +1583,10 @@
  "bahnhofplatz, 8001, zurich, ch": {
   "lat": 47.3770918,
   "lon": 8.5407934
+ },
+ "bahnhofstr. 10, ottobeuren, de": {
+  "lat": 47.9420105,
+  "lon": 10.3021607
  },
  "bahnhofstr. 27 88662 überlingen, überlingen, germany": {
   "lat": 47.7687273,
@@ -1883,6 +1899,10 @@
  },
  "g1 raum für kultur, gunzoweg 1 88662 überlingen, überlingen , germany": null,
  "g82x+ff häggenschwil, st. gallen, ch": null,
+ "galgenhölzle, münsterstr. 10, überlingen, germany": {
+  "lat": 47.7668172,
+  "lon": 9.1599656
+ },
  "gallusplatz, st. gallen, ch": {
   "lat": 47.422605,
   "lon": 9.3760198
@@ -2067,6 +2087,10 @@
  "im stadtpark, winterthur 8400,, winterthur, ch": {
   "lat": 47.5004876,
   "lon": 8.7290045
+ },
+ "im ug dorfgemeinschaftshaus 88662 überlingen-nußdorf, überlingen-nußdorf, germany": {
+  "lat": 47.7528468,
+  "lon": 9.1969984
  },
  "industriestrasse 29, 8305 dietlikon, switzerland, dietlikon, zh, zh, ch": {
   "lat": 47.4126017,
@@ -2508,6 +2532,10 @@
   "lat": 47.5040452,
   "lon": 8.7255179
  },
+ "schaffhauserstrasse 70, 8152 opfikon, switzerland, opfikon, zh, zh, ch": {
+  "lat": 47.4309524,
+  "lon": 8.5623324
+ },
  "schiffbaustrasse 10, 8005 zürich, switzerland, zürich, zh, zh, ch": {
   "lat": 47.3891586,
   "lon": 8.5176846
@@ -2519,6 +2547,10 @@
  "schmidgasse 6, 8001 zürich, switzerland, zürich, zh, zh, ch": {
   "lat": 47.3746625,
   "lon": 8.5435369
+ },
+ "schulstr. 6 88662 überlingen, überlingen, germany": {
+  "lat": 47.7658622,
+  "lon": 9.1615937
  },
  "schwendetalstrasse 85, 9057 wasserauen, switzerland, wasserauen, ai, ai, ch": {
   "lat": 47.2857062,
