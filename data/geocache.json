@@ -230,6 +230,10 @@
   "lat": 28.5360605,
   "lon": -81.3971322
  },
+ "12449 withlacoochee blvd, dade city, fl, fl, us": {
+  "lat": 28.9744474,
+  "lon": -82.4305676
+ },
  "12550 morris bridge rd, thonotosassa, fl 33592, usa, thonotosassa, fl, fl, us": null,
  "12550 morris bridge rd, thonotosassa, fl, fl, us": {
   "lat": 28.0802059,
@@ -1039,6 +1043,10 @@
  "433 e altamonte dr., altamonte springs, fl, fl, us": {
   "lat": 28.6665483,
   "lon": -81.3812261
+ },
+ "4399 winter lake rd, lakeland, fl 33803, usa, lakeland, fl, fl, us": {
+  "lat": 27.9918021,
+  "lon": -81.8661603
  },
  "4399 winter lake rd, lakeland, fl, fl, us": {
   "lat": 27.9918021,
@@ -2007,6 +2015,10 @@
   "lat": 47.8462671,
   "lon": 8.8583034
  },
+ "hechtplatz, 8001 zürich, zürich, ch": {
+  "lat": 47.3684617,
+  "lon": 8.5445367
+ },
  "hegi 5, st. gallen, ch": {
   "lat": 47.4801032,
   "lon": 9.5703199
@@ -2488,6 +2500,10 @@
   "lat": 47.7817859,
   "lon": 9.1989677
  },
+ "reutehöfe 5 - 7 88662 überlingen, überlingen, germany": {
+  "lat": 47.8257674,
+  "lon": 9.1238938
+ },
  "rolandstrasse 22, 8004 zürich, switzerland, zürich, zh, zh, ch": {
   "lat": 47.3795062,
   "lon": 8.525971
@@ -2865,6 +2881,10 @@
   "lon": 9.1950439
  },
  "zunftsaal, blue monkey, zunfthaus zur schneidern. stüssihofstatt 3 - 8001 zürich, switzerland, zürich, ch": null,
+ "zur kesselschmiede 37, 8400 winterthur, switzerland, winterthur, zh, zh, ch": {
+  "lat": 47.4937801,
+  "lon": 8.7167037
+ },
  "zurich airport, the circle 02, kloten, ch": {
   "lat": 47.4504729,
   "lon": 8.5652461
