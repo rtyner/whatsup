@@ -540,6 +540,10 @@
   "lat": 27.9610336,
   "lon": -82.4637488
  },
+ "1912 s dale mabry hwy, tampa, fl 33629, usa, tampa, fl, fl, us": {
+  "lat": 27.9115308,
+  "lon": -82.5060993
+ },
  "1925 e 2nd ave #102, tampa, fl 33605, usa, tampa, fl, fl, us": {
   "lat": 27.9566827,
   "lon": -82.4442835
@@ -830,6 +834,7 @@
   "lat": 27.799917,
   "lon": -82.654854
  },
+ "301 north hwy, thonotosassa, fl 33592, usa, thonotosassa, fl, fl, us": null,
  "301 w bay dr, largo, fl 33770, usa, largo, fl, fl, us": {
   "lat": 27.916683,
   "lon": -82.797928
@@ -886,6 +891,10 @@
   "lat": 28.2064881,
   "lon": -82.4621439
  },
+ "340 beach dr ne, st. petersburg, fl 33701, usa, st. petersburg, fl, fl, us": {
+  "lat": 27.7744658,
+  "lon": -82.6318274
+ },
  "340 beach drive northeast, saint petersburg, fl, fl, us": {
   "lat": 27.7760202,
   "lon": -82.6322271
@@ -939,6 +948,10 @@
  "3635 florida avenue south, lakeland, fl, fl, us": {
   "lat": 27.9986498,
   "lon": -81.9571836
+ },
+ "3636 henderson blvd, tampa, fl 33609, usa, tampa, fl, fl, us": {
+  "lat": 27.9351158,
+  "lon": -82.5043727
  },
  "369 n new york ave, winter park, fl, fl, us": {
   "lat": 28.6001966,
@@ -2564,6 +2577,10 @@
   "lat": 47.3746625,
   "lon": 8.5435369
  },
+ "schmiedgasse 30, rapperswil, ch": {
+  "lat": 47.2269945,
+  "lon": 8.8184156
+ },
  "schulstr. 6 88662 überlingen, überlingen, germany": {
   "lat": 47.7658622,
   "lon": 9.1615937
@@ -2656,9 +2673,17 @@
   "lat": 47.3665695,
   "lon": 8.5484195
  },
+ "stadthausstrasse 8, winterthur, ch": {
+  "lat": 47.5003967,
+  "lon": 8.7272434
+ },
  "stampfenbachstrasse 60, 8006 zürich, switzerland, zürich, zh, zh, ch": {
   "lat": 47.3812254,
   "lon": 8.5424567
+ },
+ "steig 1, 8465 rudolfingen, switzerland, trüllikon, zh, zh, ch": {
+  "lat": 47.6413769,
+  "lon": 8.6711677
  },
  "steinhausgasse 3 88662 überlingen, überlingen, germany": {
   "lat": 47.7677117,
@@ -2766,6 +2791,10 @@
   "lat": 47.5004924,
   "lon": 8.7252466
  },
+ "tösstalstrasse 2, 8400 winterthur, switzerland, winterthur, zh, zh, ch": {
+  "lat": 47.4981716,
+  "lon": 8.731391
+ },
  "tüfenaustrasse 2621, st. gallen, ch": null,
  "universitätstrasse 16, zurich, ch": {
   "lat": 47.3793567,
@@ -2795,6 +2824,10 @@
  "vorbuchenstrasse 20, zurich, ch": {
   "lat": 47.4418066,
   "lon": 8.6157161
+ },
+ "walenseestrasse 17, 8882 quarten, switzerland, quarten, sg, sg, ch": {
+  "lat": 47.1132452,
+  "lon": 9.2549557
  },
  "wallisellerstrasse 100, opfikon, ch": {
   "lat": 47.4293706,
@@ -2847,6 +2880,10 @@
  "wolfgangstrasse 53, st. gallen, ch": {
   "lat": 47.4031897,
   "lon": 9.3308985
+ },
+ "zangmeisterstr 4, memmingen, de": {
+  "lat": 47.9861759,
+  "lon": 10.1799404
  },
  "zeughausstrasse 65, 8400 winterthur, switzerland, winterthur, zh, zh, ch": {
   "lat": 47.4951892,
