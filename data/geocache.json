@@ -508,6 +508,10 @@
   "lat": 27.8237611,
   "lon": -82.6112265
  },
+ "19 n orange ave, orlando, fl 32801, usa, orlando, fl, fl, us": {
+  "lat": 28.5428195,
+  "lon": -81.3789214
+ },
  "19 north orange avenue, orlando, fl, fl, us": {
   "lat": 28.5424773,
   "lon": -81.3789432
@@ -556,6 +560,7 @@
   "lat": 28.5439391,
   "lon": -81.3753556
  },
+ "195 s westmonte dr #1104, altamonte springs, fl 32714, usa, altamonte springs, fl, fl, us": null,
  "200 n park ave,, winter park, fl, fl, us": {
   "lat": 28.598801,
   "lon": -81.350963
@@ -696,6 +701,10 @@
  "238 s line dr, apopka, fl, fl, us": {
   "lat": 28.6739418,
   "lon": -81.4601148
+ },
+ "2390 5th ave s, st. petersburg, fl 33712, usa, st. petersburg, fl, fl, us": {
+  "lat": 27.7661,
+  "lon": -82.671288
  },
  "2415 n orange ave, orlando, fl, fl, us": {
   "lat": 28.5736768,
@@ -956,6 +965,10 @@
  "369 n new york ave, winter park, fl, fl, us": {
   "lat": 28.6001966,
   "lon": -81.3530572
+ },
+ "3705 n apopka vineland rd, orlando, fl 32818, apopka, fl, fl, us": {
+  "lat": 28.5526944,
+  "lon": -81.4896284
  },
  "375 seminole blvd., largo, 33770, fl, clearwater, fl, fl, us": {
   "lat": 27.9136172,
@@ -1705,6 +1718,10 @@
   "lat": 47.7973128,
   "lon": 9.1527385
  },
+ "brauerstrasse 31., zürich, ch": {
+  "lat": 47.3776759,
+  "lon": 8.5270955
+ },
  "brauerstrasse 80, 8004 zürich, switzerland, zürich, zh, zh, ch": {
   "lat": 47.3792766,
   "lon": 8.5244888
@@ -2328,6 +2345,7 @@
   "lat": 27.8931599,
   "lon": -82.6892953
  },
+ "main station zurich , 8.00 sharp!, zürich, ch": null,
  "marktgasse 1, feldkirch, at": {
   "lat": 47.8965932,
   "lon": 16.9067018
@@ -2884,6 +2902,10 @@
  "zangmeisterstr 4, memmingen, de": {
   "lat": 47.9861759,
   "lon": 10.1799404
+ },
+ "zelgenstrasse 12, horgen, ch": {
+  "lat": 47.253634,
+  "lon": 8.6062688
  },
  "zeughausstrasse 65, 8400 winterthur, switzerland, winterthur, zh, zh, ch": {
   "lat": 47.4951892,
