@@ -165,6 +165,10 @@
   "lat": 27.9378695,
   "lon": -81.5760485
  },
+ "1156 w sr 436, altamonte springs, fl, fl, us": {
+  "lat": 28.6632895,
+  "lon": -81.3465072
+ },
  "11595 fountainhead dr, tampa, fl, fl, us": {
   "lat": 28.8938564,
   "lon": -81.2714021
@@ -387,6 +391,10 @@
  "1550 s lakemont ave, winter park, fl 32792, usa, winter park, fl, fl, us": {
   "lat": 28.5809691,
   "lon": -81.3274365
+ },
+ "160 s boyd st, winter garden, fl, fl, us": {
+  "lat": 28.5641265,
+  "lon": -81.5869361
  },
  "1600 crooked can loop, clermont, fl, fl, us": {
   "lat": 28.6053517,
@@ -1041,6 +1049,10 @@
   "lat": 28.3932268,
   "lon": -81.2665588
  },
+ "4120 e highway 60, valrico, fl, fl, us": {
+  "lat": 27.9379,
+  "lon": -82.232995
+ },
  "41404 cr 54 zephyrhills, fl 33540, polk city, fl, fl, us": null,
  "4202 e fowler ave, tampa, fl 33620, usa, tampa, fl, fl, us": {
   "lat": 28.0599999,
@@ -1618,6 +1630,10 @@
   "lat": 47.3770918,
   "lon": 8.5407934
  },
+ "bahnhofsplatz 41, konstanz, konstanz, de": {
+  "lat": 47.6588689,
+  "lon": 9.1772175
+ },
  "bahnhofstr. 10, ottobeuren, de": {
   "lat": 47.9420105,
   "lon": 10.3021607
@@ -1825,6 +1841,10 @@
  "dr.anton-schneider-straße 28b / gebäude m, dornbirn, at": {
   "lat": 47.4211098,
   "lon": 9.7489205
+ },
+ "dufourstrasse 49, 8008 zürich, zurich, ch": {
+  "lat": 47.3622964,
+  "lon": 8.5492273
  },
  "dufourstrasse 50, 9000 st. gallen, switzerland, st. gallen, ch": {
   "lat": 47.4300025,
