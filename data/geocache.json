@@ -1007,6 +1007,10 @@
   "lon": -82.5077651
  },
  "400 bonnet spgs blvd, lakeland, fl 33815, usa, lakeland, fl, fl, us": null,
+ "400 bonnet springs,, lakeland, fl, fl, us": {
+  "lat": 28.0491509,
+  "lon": -81.9687349
+ },
  "400 n primrose dr, orlando, fl 32803, usa, orlando, fl, fl, us": {
   "lat": 28.5483644,
   "lon": -81.3483587
@@ -1706,6 +1710,7 @@
   "lat": 47.352562,
   "lon": 8.5576948
  },
+ "between park boulevard and 102nd avenue, off seminole boulevard, seminole, fl, fl, us": null,
  "bleicherweg 10, 8002 zürich, switzerland, zürich, zh, zh, ch": {
   "lat": 47.3685768,
   "lon": 8.537048
