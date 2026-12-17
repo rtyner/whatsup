@@ -1095,6 +1095,10 @@
   "lat": 28.6011556,
   "lon": -81.3648647
  },
+ "433 e altamonte dr, altamonte springs, fl 32701, usa, altamonte springs, fl, fl, us": {
+  "lat": 28.6665291,
+  "lon": -81.3812175
+ },
  "433 e altamonte dr., altamonte springs, fl, fl, us": {
   "lat": 28.6665483,
   "lon": -81.3812261
@@ -2233,6 +2237,10 @@
  "kirchstraße 4, 88709 meersburg, meersburg, de": {
   "lat": 47.6950797,
   "lon": 9.2721659
+ },
+ "klosbachstrasse 116, zurich, ch": {
+  "lat": 47.368447,
+  "lon": 8.5620085
  },
  "klosbachstrasse 25, 8032 zürich, switzerland, zürich, zh, zh, ch": {
   "lat": 47.3658884,
