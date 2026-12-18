@@ -1140,6 +1140,10 @@
   "lat": 28.2230224,
   "lon": -82.3788919
  },
+ "4680 w village dr, tampa, fl 33624, usa, tampa, fl, fl, us": {
+  "lat": 28.0715341,
+  "lon": -82.5239957
+ },
  "4707 e 18th ave, tampa, fl, fl, us": {
   "lat": 27.9685139,
   "lon": -82.4057431
@@ -1208,6 +1212,10 @@
  "5107 n 22nd st., tampa, fl, fl, us": {
   "lat": 27.9930252,
   "lon": -82.4346553
+ },
+ "514 ariana street, lakeland, fl, fl, us": {
+  "lat": 28.025816,
+  "lon": -81.96228
  },
  "520 cleveland st, clearwater, fl, fl, us": {
   "lat": 27.965745,
@@ -1309,6 +1317,10 @@
   "lat": 27.8390717,
   "lon": -82.6309246
  },
+ "6140 turkey creek rd, plant city, fl, fl, us": {
+  "lat": 27.98319,
+  "lon": -82.1703623
+ },
  "615 2nd ave ne, st. petersburg, fl 33701, usa, st. petersburg, fl, fl, us": {
   "lat": 27.7732373,
   "lon": -82.6344297
@@ -1341,6 +1353,10 @@
  "6625 florida ave s, lakeland, fl, fl, us": {
   "lat": 28.031225,
   "lon": -81.9571225
+ },
+ "6748 memorial hwy, tampa, fl 33615, usa, tampa, fl, fl, us": {
+  "lat": 27.9831104,
+  "lon": -82.5674127
  },
  "678 75th avenue, saint petersburg, fl, fl, us": {
   "lat": 27.8406292,
@@ -2269,6 +2285,10 @@
  "krummebergstr. 20 88662 überlingen, überlingen, germany": {
   "lat": 47.7681745,
   "lon": 9.16182
+ },
+ "krummebergstr. 30 88662 überlingen, friolzheim, germany": {
+  "lat": 47.7675807,
+  "lon": 9.1631535
  },
  "krummebergstr. 30 88662 überlingen, langenargen, germany": {
   "lat": 47.7675807,
