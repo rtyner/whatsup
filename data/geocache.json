@@ -35,6 +35,10 @@
   "lat": 28.0373799,
   "lon": -81.9495013
  },
+ "100 lake morton dr, lakeland, fl 33801, usa, lakeland, fl, fl, us": {
+  "lat": 28.0373799,
+  "lon": -81.9495013
+ },
  "100 mirror lake dr n, st. petersburg, fl 33701, usa, st. petersburg, fl, fl, us": {
   "lat": 27.7761287,
   "lon": -82.6411517
@@ -255,6 +259,10 @@
   "lat": 28.0801036,
   "lon": -82.3336226
  },
+ "127 s orange ave, orlando, fl 32801, usa, orlando, fl, fl, us": {
+  "lat": 28.5411851,
+  "lon": -81.3788421
+ },
  "12856 u.s. highway 301 north, thonotosassa, fl, fl, us": {
   "lat": 28.04652,
   "lon": -82.73822
@@ -423,6 +431,10 @@
  "1617 n franklin st, tampa, fl 33602, usa, tampa, fl, fl, us": {
   "lat": 27.9503814,
   "lon": -82.4588074
+ },
+ "1626 sherwood street, clearwater, fl, fl, us": {
+  "lat": 27.980602,
+  "lon": -82.7695204
  },
  "16418 new independence way #140, winter garden, fl, fl, us": {
   "lat": 28.4739121,
@@ -600,6 +612,10 @@
  "205 east main street, lakeland, fl, fl, us": {
   "lat": 28.0440506,
   "lon": -81.9560336
+ },
+ "205 manns harbor dr., apollo beach, fl, fl, us": {
+  "lat": 27.7476909,
+  "lon": -82.4178783
  },
  "2079 w town center blvd, orlando, fl, fl, us": {
   "lat": 28.3825247,
@@ -1185,6 +1201,10 @@
   "lat": 28.5467144,
   "lon": -81.3857984
  },
+ "501 2nd ave ne, st. petersburg, fl 33701, usa, st. petersburg, fl, fl, us": {
+  "lat": 27.7739683,
+  "lon": -82.6305522
+ },
  "501 2nd ave ne, st. petersburg, fl, fl, us": {
   "lat": 27.7736588,
   "lon": -82.6297559
@@ -1578,6 +1598,10 @@
  "albisstrasse 103, 8038, zurich, ch": {
   "lat": 47.3390791,
   "lon": 8.5302916
+ },
+ "alpenstrasse 176 8203 schaffhausen, schaffhausen, ch": {
+  "lat": 47.6971527,
+  "lon": 8.6593763
  },
  "am bellevue, zürich, ch": {
   "lat": 47.3665931,
@@ -2884,6 +2908,10 @@
   "lon": 9.3776353
  },
  "turnerstrasse 1, 8400 winterthur, switzerland, winterthur, zh, zh, ch": {
+  "lat": 47.5004924,
+  "lon": 8.7252466
+ },
+ "turnerstrasse 1, 8400, winterthur, ch": {
   "lat": 47.5004924,
   "lon": 8.7252466
  },
