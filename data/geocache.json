@@ -347,6 +347,7 @@
   "lat": 27.9960583,
   "lon": -82.471027
  },
+ "13998 balm boyette rd, lithia, fl 33547, usa, lithia, fl, fl, us": null,
  "14111 shoreside way, winter garden, fl, fl, us": {
   "lat": 28.4732108,
   "lon": -81.6239142
@@ -1103,6 +1104,10 @@
   "lon": -82.4378514
  },
  "4221 w. boy scout blvd, suite 140, tampa, fl, fl, us": null,
+ "4270 aloma ave, suite 132, winter park, fl, fl, us": {
+  "lat": 28.6032923,
+  "lon": -81.3627288
+ },
  "4280 w vine st, kissimmee, fl 34741, usa, kissimmee, fl, fl, us": {
   "lat": 28.3033069,
   "lon": -81.4528302
@@ -1386,6 +1391,10 @@
   "lat": 28.4635633,
   "lon": -81.4647522
  },
+ "6831 narra st, new port richey, fl, fl, us": {
+  "lat": 28.2441768,
+  "lon": -82.7192671
+ },
  "6920 e fletcher ave, tampa, fl 33637, usa, tampa, fl, fl, us": {
   "lat": 28.0720492,
   "lon": -82.3693613
@@ -1401,6 +1410,10 @@
  "699 cypress gardens boulevard, winter haven, fl, fl, us": {
   "lat": 27.9801848,
   "lon": -81.6699393
+ },
+ "7007 seaworld drive,, orlando, fl, fl, us": {
+  "lat": 28.4103676,
+  "lon": -81.4606861
  },
  "701 channelside drive, tampa, fl, fl, us": {
   "lat": 27.9440723,
@@ -2179,6 +2192,10 @@
  "holt ave, winter park, fl 32789, usa, winter park, fl, fl, us": {
   "lat": 28.5944641,
   "lon": -81.3510943
+ },
+ "hula bay club, west tyson avenue, tampa, fl, fl, us": {
+  "lat": 27.8855348,
+  "lon": -82.5345605
  },
  "hussenstraße 28, 78462 konstanz-altstadt, germany, konstanz, bw, bw, de": {
   "lat": 47.6598131,
