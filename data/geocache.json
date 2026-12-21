@@ -1262,6 +1262,10 @@
   "lat": 27.9936531,
   "lon": -82.3710451
  },
+ "5223 orient rd, tampa, fl 33610, usa, tampa, fl, fl, us": {
+  "lat": 27.9936531,
+  "lon": -82.3710451
+ },
  "526 oakfield dr., brandon, fl, fl, us": {
   "lat": 27.9338945,
   "lon": -82.2918344
@@ -1568,6 +1572,10 @@
   "lat": 28.4308441,
   "lon": -81.4701242
  },
+ "913 n dale mabry hwy, tampa, fl 33609, usa, tampa, fl, fl, us": {
+  "lat": 27.9508785,
+  "lon": -82.5057126
+ },
  "9165 s john young pkwy, orlando, fl 32819, usa, orlando, fl, fl, us": {
   "lat": 28.5729581,
   "lon": -81.417376
@@ -1797,6 +1805,7 @@
   "lat": 47.3669581,
   "lon": 8.533296
  },
+ "blue jacket park 2501 general rees ave, orlando, fl 32814, united states, orlando, fl, fl, us": null,
  "bodanstraße 20, konstanz, de": {
   "lat": 47.6583293,
   "lon": 9.174026
