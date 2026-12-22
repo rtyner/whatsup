@@ -275,6 +275,10 @@
   "lat": 49.7823341,
   "lon": 9.1823385
  },
+ "1300 n. mills ave., orlando, fl, fl, us": {
+  "lat": 28.562389,
+  "lon": -81.364537
+ },
  "1300 s denning dr, winter park, fl 32789, winter park, fl, fl, us": {
   "lat": 28.586275,
   "lon": -81.360728
@@ -346,6 +350,10 @@
  "13830 w hillsborough ave, tampa, fl, fl, us": {
   "lat": 27.9960583,
   "lon": -82.471027
+ },
+ "13925 landstar blvd, orlando, fl 32824, usa, orlando, fl, fl, us": {
+  "lat": 28.3644993,
+  "lon": -81.3654066
  },
  "13998 balm boyette rd, lithia, fl 33547, usa, lithia, fl, fl, us": null,
  "14111 shoreside way, winter garden, fl, fl, us": {
@@ -2718,6 +2726,10 @@
  "schiffbaustrasse 10, zürich, ch": {
   "lat": 47.3891509,
   "lon": 8.5177829
+ },
+ "schindlerstraße 1, 6922 wolfurt, austria, wolfurt, at": {
+  "lat": 47.4667813,
+  "lon": 9.750197
  },
  "schmidgasse 6, 8001 zürich, switzerland, zürich, zh, zh, ch": {
   "lat": 47.3746625,
