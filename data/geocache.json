@@ -107,6 +107,10 @@
   "lat": 27.9143224,
   "lon": -82.7845335
  },
+ "10500 wilderness park blvd, new port richey, fl, fl, us": {
+  "lat": 28.2409711,
+  "lon": -82.7198519
+ },
  "10530 county rd 39, lithia, fl 33547, usa, lithia, fl, fl, us": null,
  "10575 49th st north,, clearwater, fl, fl, us": {
   "lat": 27.9017695,
@@ -456,6 +460,10 @@
  "16640 boyette rd, riverview, fl, fl, us": {
   "lat": 27.8571911,
   "lon": -82.3252093
+ },
+ "1681 amazing way, ocoee, fl, fl, us": {
+  "lat": 28.5622313,
+  "lon": -81.5326406
  },
  "169 1st avenue north, st. petersburg, fl, fl, us": {
   "lat": 27.772299,
@@ -1939,6 +1947,10 @@
   "lon": 9.7489205
  },
  "dr.anton-schneider-straße 28b / gebäude m, dornbirn, at": {
+  "lat": 47.4211098,
+  "lon": 9.7489205
+ },
+ "dr.anton-schneider-straße 28b, gebäude m, dornbirn, at": {
   "lat": 47.4211098,
   "lon": 9.7489205
  },
