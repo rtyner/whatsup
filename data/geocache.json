@@ -1904,6 +1904,10 @@
   "lat": 47.7674317,
   "lon": 9.1580654
  },
+ "christophstr. 2 b 88662 überlingen, übelingen, germany": {
+  "lat": 47.7674317,
+  "lon": 9.1580654
+ },
  "christophstr. 2 b 88662 überlingen, überlingen, germany": {
   "lat": 47.7680587,
   "lon": 9.1553829
@@ -2129,6 +2133,10 @@
   "lat": 47.3701603,
   "lon": 8.5105047
  },
+ "gärten in überlingen und umgebung, überlingen, germany": {
+  "lat": 47.7640475,
+  "lon": 9.1990743
+ },
  "hafenstr. 1a 88662 überlingen, überlingen, germany": {
   "lat": 47.7656056,
   "lon": 9.1628234
@@ -2160,6 +2168,10 @@
  "hardturmstrasse 253, zürich, ch": {
   "lat": 47.3933453,
   "lon": 8.508451
+ },
+ "hauptbahnhof, 8001 zürich, switzerland, zürich, zh, zh, ch": {
+  "lat": 47.3784359,
+  "lon": 8.5399617
  },
  "hauptstr. 44 88662 überlingen, überlingen, germany": {
   "lat": 47.8047037,
@@ -2412,6 +2424,7 @@
   "lat": 47.7662245,
   "lon": 9.1598866
  },
+ "landungsplatz haus nr. 3 88662 überlingen, friedrichshafen, germany": null,
  "landungsplatz haus nr. 3 88662 überlingen, überlingen, germany": {
   "lat": 47.7663925,
   "lon": 9.159313
@@ -2970,6 +2983,10 @@
   "lon": 8.731391
  },
  "tüfenaustrasse 2621, st. gallen, ch": null,
+ "uferpark, bahnhofstraße , überlingen, germany": {
+  "lat": 47.7713245,
+  "lon": 9.1370255
+ },
  "universitätstrasse 16, zurich, ch": {
   "lat": 47.3793567,
   "lon": 8.5483147
