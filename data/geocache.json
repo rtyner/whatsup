@@ -87,6 +87,10 @@
   "lat": 27.9655601,
   "lon": -82.7927615
  },
+ "10243 elbow bend rd, riverview, fl 33578, usa, riverview, fl, fl, us": {
+  "lat": 27.8584003,
+  "lon": -82.3391347
+ },
  "1042 n mills ave, orlando, fl, fl, us": {
   "lat": 28.5597424,
   "lon": -81.3645401
@@ -785,6 +789,10 @@
   "lat": 28.0092809,
   "lon": -82.6781784
  },
+ "2537 state road 580, clearwater, fl, fl, us": {
+  "lat": 28.0191701,
+  "lon": -82.7323899
+ },
  "2539 countryside blvd, ste 6, clearwater, fl, fl, us": {
   "lat": 28.014344,
   "lon": -82.73388
@@ -920,6 +928,10 @@
  "309 w central ave, winter haven, fl, fl, us": {
   "lat": 28.0225778,
   "lon": -81.7273209
+ },
+ "3098 oak creek dr n, clearwater, fl 33761, usa, clearwater, fl, fl, us": {
+  "lat": 28.046533,
+  "lon": -82.7119619
  },
  "3116 n florida ave, tampa, fl, fl, us": {
   "lat": 27.9727035,
@@ -1580,6 +1592,10 @@
   "lat": 28.4484122,
   "lon": -81.4715719
  },
+ "9101 international dr ste 2100, orlando, fl 32819, usa, orlando, fl, fl, us": {
+  "lat": 28.4484122,
+  "lon": -81.4715719
+ },
  "9101 international dr, orlando, fl, fl, us": {
   "lat": 28.4327286,
   "lon": -81.4704528
@@ -1821,6 +1837,10 @@
   "lat": 47.3669581,
   "lon": 8.533296
  },
+ "bleichestrasse 32, 8400 winterthur, switzerland, winterthur, zh, zh, ch": {
+  "lat": 47.5024746,
+  "lon": 8.7165916
+ },
  "blue jacket park 2501 general rees ave, orlando, fl 32814, united states, orlando, fl, fl, us": null,
  "bodanstraße 20, konstanz, de": {
   "lat": 47.6583293,
@@ -1925,6 +1945,10 @@
  "crescent lake dr n, st. petersburg, fl, fl, us": {
   "lat": 27.7865704,
   "lon": -82.6430875
+ },
+ "dade city, fl 33525, usa, dade city, fl, fl, us": {
+  "lat": 28.3485226,
+  "lon": -82.1891227
  },
  "davidstrasse 18, 9000 st. gallen, switzerland, st. gallen, sg, sg, ch": {
   "lat": 47.4209003,
@@ -3079,6 +3103,10 @@
  "zelgenstrasse 12, horgen, ch": {
   "lat": 47.253634,
   "lon": 8.6062688
+ },
+ "zeughausgasse 3/2. stock, feldkirch, at": {
+  "lat": 47.2367246,
+  "lon": 9.5957205
  },
  "zeughausstrasse 65, 8400 winterthur, switzerland, winterthur, zh, zh, ch": {
   "lat": 47.4951892,
