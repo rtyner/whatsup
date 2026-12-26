@@ -1990,6 +1990,10 @@
   "lat": 47.4300025,
   "lon": 9.3722184
  },
+ "dübendorfstrasse 48, 8602 wangen-brüttisellen, switzerland, wangen-brüttisellen, zh, zh, ch": {
+  "lat": 47.4087124,
+  "lon": 8.6358737
+ },
  "ebnaterstrasse 31, wattwil, ch": {
   "lat": 47.3005897,
   "lon": 9.091203
@@ -2018,6 +2022,10 @@
  "europaallee 36, zürich, zh, zh, ch": {
   "lat": 47.3790111,
   "lon": 8.53255
+ },
+ "europaallee 41, 8021 zürich, switzerland, zürich, zh, zh, ch": {
+  "lat": 47.3788767,
+  "lon": 8.5314108
  },
  "falkenstrasse 1, 8001 zürich, switzerland, zürich, zh, zh, ch": {
   "lat": 47.3657678,
@@ -3018,6 +3026,10 @@
  "untere bahnhofstrasse, rapperswil, ch": {
   "lat": 47.2258786,
   "lon": 8.8186675
+ },
+ "unterer graben 21, 9000 st. gallen, switzerland, st. gallen, sg, sg, ch": {
+  "lat": 47.4277019,
+  "lon": 9.3746058
  },
  "unterer graben 25, 8400, winterthur, ch": {
   "lat": 47.4992183,
