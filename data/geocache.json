@@ -242,6 +242,10 @@
   "lat": 27.8891337,
   "lon": -82.7290122
  },
+ "1234 central ave ,, st. petersburg, fl, fl, us": {
+  "lat": 27.7706927,
+  "lon": -82.6512144
+ },
  "12403 s orange blossom trl, orlando, fl, fl, us": {
   "lat": 28.5360605,
   "lon": -81.3971322
@@ -739,6 +743,10 @@
   "lat": 27.771391,
   "lon": -82.636117
  },
+ "2325 dr m.l.k. jr st n, st. petersburg, fl 33704, usa, st. petersburg, fl, fl, us": {
+  "lat": 27.804779,
+  "lon": -82.64682
+ },
  "2329 28th street n,, saint petersburg, fl, fl, us": {
   "lat": 27.7931266,
   "lon": -82.6712276
@@ -1113,6 +1121,10 @@
  "4120 e highway 60, valrico, fl, fl, us": {
   "lat": 27.9379,
   "lon": -82.232995
+ },
+ "4138 west boy scout boulevard, tampa, fl, fl, us": {
+  "lat": 27.9658156,
+  "lon": -82.5135474
  },
  "41404 cr 54 zephyrhills, fl 33540, polk city, fl, fl, us": null,
  "4202 e fowler ave, tampa, fl 33620, usa, tampa, fl, fl, us": {
