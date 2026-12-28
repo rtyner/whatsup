@@ -111,6 +111,7 @@
   "lat": 27.9143224,
   "lon": -82.7845335
  },
+ "10500 wilderness park blvd, new port richey, fl 34655, usa, new port richey, fl, fl, us": null,
  "10500 wilderness park blvd, new port richey, fl, fl, us": {
   "lat": 28.2409711,
   "lon": -82.7198519
@@ -1270,6 +1271,7 @@
   "lat": 27.9409148,
   "lon": -82.4538716
  },
+ "5060 lunn rd, lakeland, fl 33811, usa, lakeland, fl, fl, us": null,
  "510 n rome street ,, tampa, fl, fl, us": {
   "lat": 27.9419057,
   "lon": -82.453668
@@ -1592,6 +1594,7 @@
   "lat": 27.9419379,
   "lon": -82.4687706
  },
+ "9010 north mobley rd. odessa, fl 33556, odessa, fl, fl, us": null,
  "9015 park blvd, seminole, fl, fl, us": {
   "lat": 27.8394272,
   "lon": -82.7578868
@@ -2555,6 +2558,10 @@
   "lat": 47.8965932,
   "lon": 16.9067018
  },
+ "marktstrasse 9, 9435 heerbrugg, switzerland, au, sg, sg, ch": {
+  "lat": 47.4104208,
+  "lon": 9.6261028
+ },
  "marktstätte 6, 78462 konstanz-altstadt, germany, konstanz, bw, bw, de": {
   "lat": 47.66065,
   "lon": 9.1769461
@@ -2663,6 +2670,10 @@
  "obere st. leonhard-str. 71 88662 überlingen, überlingen, germany": {
   "lat": 47.7652173,
   "lon": 9.1835156
+ },
+ "obere wangenstrasse 2a, wangen-brüttisellen, ch": {
+  "lat": 47.4179472,
+  "lon": 8.6408711
  },
  "obere-st.-leonhard-str. 71 88662 überlingen, überlingen, germany": {
   "lat": 47.7652173,
