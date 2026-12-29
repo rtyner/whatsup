@@ -780,6 +780,10 @@
   "lat": 28.0130887,
   "lon": -82.1128594
  },
+ "2480 e bay, largo, fl, fl, us": {
+  "lat": 27.9180039,
+  "lon": -82.7610921
+ },
  "249 central ave, st. petersburg, fl, fl, us": {
   "lat": 27.7712889,
   "lon": -82.6363037
@@ -1101,6 +1105,10 @@
  "40220 u.s. highway 27, davenport, fl, fl, us": {
   "lat": 28.2308944,
   "lon": -81.6507368
+ },
+ "405 cypress gardens blvd, winter haven, fl 33880, usa, winter haven, fl, fl, us": {
+  "lat": 28.004502,
+  "lon": -81.7216305
  },
  "410 ollie ave, winter park, fl, fl, us": {
   "lat": 28.5945171,
@@ -2521,6 +2529,10 @@
   "lat": 47.376562,
   "lon": 8.5440755
  },
+ "limmatstrasse 152, 8005 zürich, switzerland, zürich, zh, zh, ch": {
+  "lat": 47.3853148,
+  "lon": 8.5309646
+ },
  "limmatstrasse 183, 8005 zürich, ch": {
   "lat": 47.3861381,
   "lon": 8.5291817
@@ -2557,6 +2569,10 @@
  "marktgasse 1, feldkirch, at": {
   "lat": 47.8965932,
   "lon": 16.9067018
+ },
+ "marktgasse 13-15 8400,, winterthur, ch": {
+  "lat": 47.4996448,
+  "lon": 8.7289026
  },
  "marktstrasse 9, 9435 heerbrugg, switzerland, au, sg, sg, ch": {
   "lat": 47.4104208,
