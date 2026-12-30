@@ -126,6 +126,10 @@
   "lat": 28.2035393,
   "lon": -82.6601113
  },
+ "1097 pinellas ave a, tarpon springs, fl 34689, usa, tarpon springs, fl, fl, us": {
+  "lat": 28.1469485,
+  "lon": -82.7567508
+ },
  "11 locations in der altstadt, krauchenwies, germany": {
   "lat": 49.7824158,
   "lon": 9.1823086
@@ -347,6 +351,10 @@
  "1360 e altamonte dr, altamonte springs, fl 32701, usa, altamonte springs, fl, fl, us": {
   "lat": 28.6639583,
   "lon": -81.3565198
+ },
+ "13619 n 22nd st, tampa, fl, fl, us": {
+  "lat": 28.0720054,
+  "lon": -82.4325749
  },
  "13630 morris bridge rd, thonotosassa, fl, fl, us": {
   "lat": 28.0802059,
@@ -768,6 +776,10 @@
   "lat": 27.7661,
   "lon": -82.671288
  },
+ "2415 n orange ave ste 200, orlando, fl 32804, usa, orlando, fl, fl, us": {
+  "lat": 28.5736768,
+  "lon": -81.3725203
+ },
  "2415 n orange ave, orlando, fl, fl, us": {
   "lat": 28.5736768,
   "lon": -81.3725203
@@ -893,6 +905,10 @@
  },
  "2907 w bay to bay blvd suite a100, tampa, fl, fl, us": null,
  "2909 w bay to bay , suite a-600 (rooftop), tampa, fl, fl, us": null,
+ "2940 s. comber road ,, lakeland, fl, fl, us": {
+  "lat": 28.0097985,
+  "lon": -81.9564692
+ },
  "3 phoenix building, 30 s magnolia ave, orlando, fl 32801, orlando, fl, fl, us": {
   "lat": 28.541523,
   "lon": -81.377631
@@ -2398,6 +2414,10 @@
  "klosbachstrasse 25, 8032 zürich, switzerland, zürich, zh, zh, ch": {
   "lat": 47.3658884,
   "lon": 8.5556145
+ },
+ "klosbachstrasse 3, 8032 zürich, switzerland, zürich, zh, zh, ch": {
+  "lat": 47.3652629,
+  "lon": 8.5549079
  },
  "klosterhof 8a, st. gallen, ch": {
   "lat": 47.4229754,
