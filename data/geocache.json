@@ -1388,6 +1388,10 @@
   "lat": 27.7735017,
   "lon": -82.6289034
  },
+ "600 n ashley dr, tampa, fl 33602, usa, tampa, fl, fl, us": {
+  "lat": 27.949047,
+  "lon": -82.4618867
+ },
  "6000 universal boulevard, orlando, fl, fl, us": {
   "lat": 28.4768628,
   "lon": -81.4699854
@@ -1814,6 +1818,10 @@
  "bahnhofstrasse 2, herisau, ch": {
   "lat": 47.386101,
   "lon": 9.2800622
+ },
+ "bahnhofstrasse 4, herisau, ch": {
+  "lat": 47.3864252,
+  "lon": 9.2797664
  },
  "bahnhofstrasse 7, buchs, ch": {
   "lat": 47.1667275,
@@ -2908,6 +2916,10 @@
   "lon": 8.5336387
  },
  "siewerdtstrasse 71, 8050 zürich, switzerland, zürich, zh, zh, ch": {
+  "lat": 47.412452,
+  "lon": 8.5542895
+ },
+ "siewerdtstrasse 71, zurich, ch": {
   "lat": 47.412452,
   "lon": 8.5542895
  },
