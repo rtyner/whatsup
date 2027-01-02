@@ -463,6 +463,10 @@
   "lat": 27.9503814,
   "lon": -82.4588074
  },
+ "16190 bruce b downs blvd, tampa, fl 33647, usa, tampa, fl, fl, us": {
+  "lat": 28.1173018,
+  "lon": -82.3791081
+ },
  "1626 sherwood street, clearwater, fl, fl, us": {
   "lat": 27.980602,
   "lon": -82.7695204
@@ -1619,6 +1623,10 @@
   "lat": 47.796962,
   "lon": 9.1613763
  },
+ "88697 bermatingen, germany, bermatingen, bw, bw, de": {
+  "lat": 47.7290884,
+  "lon": 9.3491605
+ },
  "8967 international drive, orlando, fl, fl, us": {
   "lat": 28.4346686,
   "lon": -81.4717826
@@ -1747,6 +1755,10 @@
  "ausstellungsstrasse 60, 8005 zürich, switzerland, zürich, zh, zh, ch": {
   "lat": 47.3829824,
   "lon": 8.5357988
+ },
+ "badenerstrasse 109, 8009, zürich, ch": {
+  "lat": 47.3740649,
+  "lon": 8.5246185
  },
  "badenerstrasse 109, zürich, zurich, ch": {
   "lat": 47.3740649,
@@ -2620,9 +2632,17 @@
   "lat": 28.012207,
   "lon": -82.709976
  },
+ "meersburg, meersburg, de": {
+  "lat": 47.6955538,
+  "lon": 9.2719656
+ },
  "metzgergasse 22, sankt gallen, ch": {
   "lat": 47.4270585,
   "lon": 9.375254
+ },
+ "milchbuck, 8057 zürich, switzerland, zürich, zh, zh, ch": {
+  "lat": 47.3988,
+  "lon": 8.54162
  },
  "museumstrasse 6, zürich, ch": {
   "lat": 47.379528,
